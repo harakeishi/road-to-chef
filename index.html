@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f4ec">
+  <meta name="description" content="調理師養成課程とプロの厨房技術を、自宅で体系的に学ぶ無料の学習アプリ">
+  <title>火と匙 — 料理を、学問にする。</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#app" id="skip-link">本文へ移動</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="火と匙 ホーム"><span class="brand-mark">火</span><span>火と匙<small>料理を、学問にする。</small></span></a>
+    <nav class="desktop-nav" aria-label="メインナビゲーション">
+      <a href="#/">ホーム</a><a href="#/roadmap">学習マップ</a><a href="#/library">講座</a><a href="#/progress">記録</a><a href="#/about">教材について</a>
+    </nav>
+    <button id="theme-button" class="icon-button" aria-label="ダークモード" aria-pressed="false" title="ダークモードを切り替える">◐</button>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <nav class="bottom-nav" aria-label="モバイルナビゲーション">
+    <a href="#/"><span aria-hidden="true">⌂</span>ホーム</a><a href="#/roadmap"><span aria-hidden="true">⌘</span>マップ</a><a href="#/library"><span aria-hidden="true">▤</span>講座</a><a href="#/progress"><span aria-hidden="true">◔</span>記録</a>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="notice">このアプリの学習記録と画面表示にはJavaScriptが必要です。</p></noscript>
+  <script src="./app.js" defer></script>
+</body>
+</html>
